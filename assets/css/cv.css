@@ -157,6 +157,7 @@
 .cv-pub__line { display: block; text-align: left; }
 .cv-pub__line .cv-url { white-space: nowrap; }
 .cv-pub__desc { display: block; }
+.cv-cites { float: right; margin-left: 1em; white-space: nowrap; font-style: italic; }
 .cv-author { white-space: nowrap; }
 
 /* Awards */

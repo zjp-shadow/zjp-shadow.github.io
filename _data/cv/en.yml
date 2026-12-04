@@ -1,5 +1,5 @@
 # English CV, rendered by _layouts/cv.html at /cv/ (PDF: /files/cv/Jiapeng_Zhang_CV_EN.pdf).
-# Keep this file and zh.yml in sync. Text fields accept Markdown (`**bold**`, `*italic*`);
+# Keep this file and zh.yml in sync. `cites` is the Google Scholar citation count. Text fields accept Markdown (`**bold**`, `*italic*`);
 # "Jia-Peng Zhang" is bolded in author lists. Links are shown without "https://".
 name: "Jia-Peng Zhang"
 name_alt: "张嘉鹏"
@@ -13,6 +13,7 @@ labels:
   switch: "中文"
   pdf: "Download PDF"
   stars: "Stars"
+  cited: "Cited by"
 
 sections:
   - title: "Education"
@@ -36,27 +37,32 @@ sections:
   - title: "Selected Publications"
     icon: "fas fa-book"
     pubs:
-      - title: "SkinTokens: A Learned Compact Representation for Unified Autoregressive Rigging"
-        authors: "Jia-Peng Zhang, Cheng-Feng Pu, Meng-Hao Guo, Yan-Pei Cao, Shi-Min Hu"
-        venue: "*ACM Transactions on Graphics (TOG)*, 2026"
-        url: "https://zjp-shadow.github.io/works/SkinTokens/"
-        desc: "Introduced *SkinTokens*, a learned discrete representation for skinning weights. By framing skinning as a sequence prediction task, the unified *TokenRig* framework jointly models skeletons and skin deformations, achieving substantial improvements in rigorous out-of-distribution geometry evaluations."
       - title: "One Model to Rig Them All: Diverse Skeleton Rigging with UniRig"
+        cites: 68
         authors: "Jia-Peng Zhang, Cheng-Feng Pu, Meng-Hao Guo, Yan-Pei Cao, Shi-Min Hu"
         venue: "*ACM Transactions on Graphics (TOG)* (***SIGGRAPH 2025***)"
         url: "https://zjp-shadow.github.io/works/UniRig/"
         desc: "Proposed UniRig, a unified framework for automated skeletal rigging leveraging large autoregressive models and a novel *Skeleton Tree Tokenization* method. Trained on *Rig-XL* (a new large-scale dataset), it efficiently generates topologically valid structures, far outperforming existing state-of-the-art tools across diverse generic models."
       - title: "CharacterGen: Efficient 3D Character Generation from Single Images with Multi-View Pose Canonicalization"
+        cites: 68
         authors: "Hao-Yang Peng, Jia-Peng Zhang, Meng-Hao Guo, Yan-Pei Cao, Shi-Min Hu"
         venue: "*ACM Transactions on Graphics (TOG)* (***SIGGRAPH 2024***), 43(4): 1–13, 2024"
         url: "https://charactergen.github.io/"
         desc: "Presented a highly efficient framework for lifting single images into pose-unified 3D character meshes. It utilizes an image-conditioned multi-view diffusion model for pose calibration and a transformer-based sparse-view network, producing geometrically and texturally robust outputs ready for animation."
       - title: "Transferring the Intelligence of VLMs to Robotic Control"
+        cites: 25
         authors: "Meng-Hao Guo, Zhe-Han Mo, Jia-Jun Wang, Yi Zhang, Kejin Wang, Yi-Xuan Deng, Jia-Peng Zhang, Yongming Rao, Shi-Min Hu"
         venue: "*arXiv preprint arXiv:2609.22966*, 2026"
         url: "https://robodawn.top/"
         desc: "Introduced *RoboDawn*, a human-intuitive interface that lets an agentic VLM control robots in a closed loop through discrete translation, rotation and gripper commands, grounded by a few in-context demonstrations. Without task-specific robot training it achieves state-of-the-art success rates on RoboTwin 2.0 C2R and RoboDojo, and transfers to a real Franka arm."
+      - title: "SkinTokens: A Learned Compact Representation for Unified Autoregressive Rigging"
+        cites: 7
+        authors: "Jia-Peng Zhang, Cheng-Feng Pu, Meng-Hao Guo, Yan-Pei Cao, Shi-Min Hu"
+        venue: "*ACM Transactions on Graphics (TOG)*, 2026"
+        url: "https://zjp-shadow.github.io/works/SkinTokens/"
+        desc: "Introduced *SkinTokens*, a learned discrete representation for skinning weights. By framing skinning as a sequence prediction task, the unified *TokenRig* framework jointly models skeletons and skin deformations, achieving substantial improvements in rigorous out-of-distribution geometry evaluations."
       - title: "TopoCap: Learning Topology-Agnostic Motion Priors for Monocular Video-to-Animation"
+        cites: 2
         authors: "Cheng-Feng Pu, Jia-Peng Zhang, Meng-Hao Guo, Yan-Pei Cao, Shi-Min Hu"
         venue: "***SIGGRAPH 2026*** *Conference Papers*"
         url: "https://arxiv.org/abs/2606.12153"
