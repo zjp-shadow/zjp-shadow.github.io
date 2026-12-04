@@ -7,7 +7,7 @@ contact:
   - { icon: "fas fa-envelope", text: "zjp24@mails.tsinghua.edu.cn", url: "mailto:zjp24@mails.tsinghua.edu.cn" }
   - { icon: "fas fa-globe", text: "zjp-shadow.github.io", url: "https://zjp-shadow.github.io" }
   - { icon: "fab fa-github", text: "zjp-shadow", url: "https://github.com/zjp-shadow" }
-  - { icon: "fas fa-graduation-cap", text: "Google Scholar (170+ citations)", url: "https://scholar.google.com/citations?user=XkE68gcAAAAJ" }
+  - { icon: "fas fa-graduation-cap", text: "Google Scholar", url: "https://scholar.google.com/citations?user=XkE68gcAAAAJ" }
 
 labels:
   switch: "中文"
