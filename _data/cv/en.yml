@@ -7,7 +7,7 @@ contact:
   - { icon: "fas fa-envelope", text: "zjp24@mails.tsinghua.edu.cn", url: "mailto:zjp24@mails.tsinghua.edu.cn" }
   - { icon: "fas fa-globe", text: "zjp-shadow.github.io", url: "https://zjp-shadow.github.io" }
   - { icon: "fab fa-github", text: "zjp-shadow", url: "https://github.com/zjp-shadow" }
-  - { icon: "fas fa-graduation-cap", text: "Google Scholar", url: "https://scholar.google.com/citations?user=XkE68gcAAAAJ" }
+  - { icon: "fas fa-graduation-cap", text: "Google Scholar (170+ citations)", url: "https://scholar.google.com/citations?user=XkE68gcAAAAJ" }
 
 labels:
   switch: "中文"
@@ -61,6 +61,11 @@ sections:
         venue: "***SIGGRAPH 2026*** *Conference Papers*"
         url: "https://arxiv.org/abs/2606.12153"
         desc: "Introduced TopoCap, the first unified framework that extracts motion from monocular video and retargets it onto characters with arbitrary, unseen skeletal topologies, from bipeds to hexapods and inanimate objects, without test-time optimization. A Graph CVAE learns a topology-agnostic motion manifold, and conditional flow matching predicts its codes from video; trained on *Mobjaverse*, a new dataset with over 5,000 skeletal topologies and 2 million frames."
+      - title: "JittorInfer: An Efficient LLM Inference Framework with Ascend NPUs"
+        authors: "Zi-Kai Xiao, Yi Zhang, Yi-Xuan Deng, Yang Zhang, Dong-Yang Li, Yu-Xuan Han, Jia-Peng Zhang, Zi-Xuan Zhu, Ling-Jie Meng, Deng-Ping Fan, Meng-Hao Guo, Shi-Min Hu"
+        venue: "*Fundamental Research*, 2026"
+        url: "https://doi.org/10.1016/j.fmre.2026.10.004"
+        desc: "Presented *JittorInfer*, a high-performance C++ LLM inference framework for Huawei Ascend NPUs built on the *Forch* computation-graph framework. It serves dense, MoE and multimodal models through an OpenAI-compatible API and delivers substantially higher throughput than vLLM-Ascend."
 
   - title: "Open Source Projects"
     icon: "fab fa-github"
@@ -69,15 +74,15 @@ sections:
         links:
           - { text: "github.com/VAST-AI-Research/UniRig", url: "https://github.com/VAST-AI-Research/UniRig" }
           - { text: "SkinTokens", url: "https://github.com/VAST-AI-Research/SkinTokens" }
-        date: "2200+ Stars"
+        date: "3200+ Stars"
         role: "Project Maintainer & Core Contributor"
         bullets:
-          - "Maintain the official open-source implementations of UniRig (SIGGRAPH 2025, 1.8k+ stars) and SkinTokens (TOG 2026, 450+ stars), distributing unified pre-trained skeleton and skinning models that rig multi-genre meshes, from functional humans to fictional inorganic artifacts."
+          - "Maintain the official open-source implementations of UniRig (SIGGRAPH 2025, 2.4k+ stars) and SkinTokens (TOG 2026, 700+ stars), distributing unified pre-trained skeleton and skinning models that rig multi-genre meshes, from functional humans to fictional inorganic artifacts."
           - "Released the curated *Rig-XL* dataset and the unified *TokenRig* pipeline that predicts skeletons and skinning weights in a single autoregressive model, enriching the broader 3D automation community."
       - org: "CharacterGen"
         links:
           - { text: "github.com/zjp-shadow/CharacterGen", url: "https://github.com/zjp-shadow/CharacterGen" }
-        date: "830+ Stars"
+        date: "860+ Stars"
         role: "Project Maintainer & Core Contributor"
         bullets:
           - "Designed and actively maintained the rendering and generation inference tools driving single-image 3D lifting, resolving pose ambiguity with canonical “A-pose” generation."
@@ -108,6 +113,11 @@ sections:
         role: "Research Intern, Video Generation (Tsinghua Summer Social Practice)"
         bullets:
           - "Studied how the metrics of video VAEs relate to the generation performance of flow-based video models."
+      - org: "VAST (Tripo)"
+        date: "2025"
+        role: "Research Intern, 3D Generation"
+        bullets:
+          - "Advanced the automatic rigging capability of the Tripo 3D generation platform, bringing UniRig and SkinTokens research into production."
       - org: "Tencent"
         date: "2024"
         role: "Research Intern"

@@ -6,7 +6,7 @@ contact:
   - { icon: "fas fa-envelope", text: "zjp24@mails.tsinghua.edu.cn", url: "mailto:zjp24@mails.tsinghua.edu.cn" }
   - { icon: "fas fa-globe", text: "zjp-shadow.github.io", url: "https://zjp-shadow.github.io" }
   - { icon: "fab fa-github", text: "zjp-shadow", url: "https://github.com/zjp-shadow" }
-  - { icon: "fas fa-graduation-cap", text: "Google Scholar", url: "https://scholar.google.com/citations?user=XkE68gcAAAAJ" }
+  - { icon: "fas fa-graduation-cap", text: "Google Scholar（被引 170+）", url: "https://scholar.google.com/citations?user=XkE68gcAAAAJ" }
 
 labels:
   switch: "English"
@@ -60,6 +60,11 @@ sections:
         venue: "***SIGGRAPH 2026*** *Conference Papers*"
         url: "https://arxiv.org/abs/2606.12153"
         desc: "提出 TopoCap，首个从单目视频中提取动作、并在无需测试时优化的情况下重定向到任意未见骨骼拓扑角色（从双足、六足生物到无生命物体）的统一框架。以图 CVAE 学习与拓扑无关的动作流形，再用条件流匹配从视频特征预测其编码；并构建了包含 5,000 余种骨骼拓扑、200 万帧的数据集 *Mobjaverse*。"
+      - title: "JittorInfer: An Efficient LLM Inference Framework with Ascend NPUs"
+        authors: "Zi-Kai Xiao, Yi Zhang, Yi-Xuan Deng, Yang Zhang, Dong-Yang Li, Yu-Xuan Han, Jia-Peng Zhang, Zi-Xuan Zhu, Ling-Jie Meng, Deng-Ping Fan, Meng-Hao Guo, Shi-Min Hu"
+        venue: "*Fundamental Research*, 2026"
+        url: "https://doi.org/10.1016/j.fmre.2026.10.004"
+        desc: "提出 *JittorInfer*，基于 *Forch* 计算图框架、面向华为昇腾 NPU 的高性能 C++ 大模型推理框架，通过 OpenAI 兼容接口支持稠密、MoE 与多模态模型，吞吐量显著高于 vLLM-Ascend。"
 
   - title: "开源项目"
     icon: "fab fa-github"
@@ -68,15 +73,15 @@ sections:
         links:
           - { text: "github.com/VAST-AI-Research/UniRig", url: "https://github.com/VAST-AI-Research/UniRig" }
           - { text: "SkinTokens", url: "https://github.com/VAST-AI-Research/SkinTokens" }
-        date: "2200+ Stars"
+        date: "3200+ Stars"
         role: "项目维护者 & 核心贡献者"
         bullets:
-          - "维护 UniRig（SIGGRAPH 2025，1.8k+ stars）与 SkinTokens（TOG 2026，450+ stars）的官方开源实现，发布统一的骨骼与蒙皮预训练模型，可为人形角色、虚构生物乃至无机物体等各类网格自动绑骨。"
+          - "维护 UniRig（SIGGRAPH 2025，2.4k+ stars）与 SkinTokens（TOG 2026，700+ stars）的官方开源实现，发布统一的骨骼与蒙皮预训练模型，可为人形角色、虚构生物乃至无机物体等各类网格自动绑骨。"
           - "发布精选数据集 *Rig-XL* 与统一的 *TokenRig* 流程，在单个自回归模型中同时预测骨骼与蒙皮权重，推动自动绑骨在三维社区中的规模化应用。"
       - org: "CharacterGen"
         links:
           - { text: "github.com/zjp-shadow/CharacterGen", url: "https://github.com/zjp-shadow/CharacterGen" }
-        date: "830+ Stars"
+        date: "860+ Stars"
         role: "项目维护者 & 核心贡献者"
         bullets:
           - "设计并维护单图三维角色生成的渲染与推理工具链，通过规范化 A-pose 生成解决姿态歧义问题。"
@@ -107,6 +112,11 @@ sections:
         role: "研究实习生 · 视频生成（清华大学暑期社会实践）"
         bullets:
           - "研究视频 VAE 的各项指标对基于 Flow 的视频生成模型性能的影响。"
+      - org: "VAST（Tripo）"
+        date: "2025"
+        role: "研究实习生 · 三维生成"
+        bullets:
+          - "推进 Tripo 三维生成平台的自动绑骨能力，将 UniRig 与 SkinTokens 的研究成果落地到产品中。"
       - org: "腾讯"
         date: "2024"
         role: "研究实习生"
