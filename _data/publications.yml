@@ -2,6 +2,20 @@
 # "Jia-Peng Zhang" is bolded automatically; `badge` is the short venue tag on the thumbnail.
 # `key` ties an entry to its page in _publications/ (front matter `pub_key`), which lives at `page`
 # and shows the large `teaser`, the abstract and the BibTeX.
+- title: "JittorInfer: An Efficient LLM Inference Framework with Ascend NPUs"
+  key: jittorinfer
+  date: 2026-10-01
+  page: /publications/jittorinfer
+  teaser: /images/publication/jittorinfer.webp
+  authors: "Zi-Kai Xiao, Yi Zhang, Yi-Xuan Deng, Yang Zhang, Dong-Yang Li, Yu-Xuan Han, Jia-Peng Zhang, Zi-Xuan Zhu, Ling-Jie Meng, Deng-Ping Fan, Meng-Hao Guo, Shi-Min Hu"
+  venue: "Fundamental Research, 2026"
+  badge: "Fundam. Res. 2026"
+  image: /images/publication/jittorinfer-thumb.webp
+  summary: "A high-performance C++ LLM inference framework for Huawei Ascend NPUs, serving dense, MoE and multimodal models with substantially higher throughput than vLLM-Ascend."
+  links:
+    - { name: "Paper", url: "https://doi.org/10.1016/j.fmre.2026.10.004" }
+    - { name: "Code", url: "https://github.com/Jittor/JittorInfer" }
+
 - title: "TopoCap: Learning Topology-Agnostic Motion Priors for Monocular Video-to-Animation"
   key: topocap
   date: 2026-06-10
